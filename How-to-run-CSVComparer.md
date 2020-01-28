@@ -18,5 +18,4 @@ The configuration XML defines the behaviour of the CSV comparison, for example, 
 </ComparisonDefinition>
 ```
 
-Example files can be found in the **ExampleData** folder
-
+Example files you can use to run are included as **ReferenceFile.csv, TargetFile.csv and Configuation.xml**
