@@ -16,4 +16,5 @@ The configuration XML defines the behaviour of the CSV comparison, for example, 
   <ToleranceType>Relative</ToleranceType>
 </ComparisonDefinition>```
 
+Example files can be found in the **ExampleData** folder
 
