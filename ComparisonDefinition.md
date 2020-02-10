@@ -1,3 +1,5 @@
+This is an example configuration file for defining the comparison behaviour
+
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <ComparisonDefinition xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
@@ -37,8 +39,25 @@ A,B,C,D
 ```
 In this case, set the HeaderRowIndex to 2. 0 the default is for the header on the first row of the file
 
-## ToleranceValue
-Not yet implemented
-
 ## ToleranceType
-Not yet implemented
+[Optional] Default = Exact
+This defines the behaviour of comparison of numeric column values. The tolerance is applied to all numeric values in the file.
+
+ToleranceType can be set to **Absolute **or **Relative**
+
+### ToleranceType = Absolute
+Break if
+```
+Math.Abs( referenceDouble - targetDouble )  > ToleranceValue
+```
+
+### ToleranceType = Relative 
+Break if
+```
+Math.Abs( (referenceDouble - targetDouble) / referenceDouble )  > ToleranceValue
+```
+
+## ToleranceValue
+The value used for Absolute or Relative double comparisons
+This is ignored for Exact ToleranceType
+
