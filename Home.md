@@ -5,5 +5,8 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 [How to run a CSV Comparison](https://github.com/jscott7/CSVComparer/wiki/How-to-run-CSVComparer)
 
 # What's new
-## 2020-02-12
+## 2020-02-13
+Renamed 'Target' to 'Candidate'. Naming convention change
+
+## 2020-02-10
 Added Tolerance for comparison of numeric fields
