@@ -12,7 +12,7 @@ Break Type: ValueMismatch. Description Key:XY, Reference Row:100, Value:10.5 != 
 ```
 The BreakDetail objects can also now be accessed programmatically
 
-If none of the key columns listed in the configuration exist in the CSV files. The comparison now terminates with break description added.
+If none of the key columns listed in the configuration exist in the CSV files the comparison terminates with a break description added.
 
 ## 2020-03-23
 Added tool to create large random test csv files
