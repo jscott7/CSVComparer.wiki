@@ -5,6 +5,15 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 [How to run a CSV Comparison](https://github.com/jscott7/CSVComparer/wiki/How-to-run-CSVComparer)
 
 # What's new
+## 2020-04-02
+Improve output. Example break now reported as:
+```
+Break Type: ValueMismatch. Description Key:XY, Reference Row:100, Value:10.5 != Candidate Row:110, Value:1.5
+```
+The BreakDetail objects can also now be accessed programmatically
+
+If none of the key columns listed in the configuration exist in the CSV files. The comparison now terminates with break description added.
+
 ## 2020-03-23
 Added tool to create large random test csv files
 
