@@ -1,6 +1,6 @@
 The program takes 3 command line arguments
 
-`CSVComparer.exe [Path to Reference CSV File] [Path to Target CSV File] [Path to Configuration XML]`
+`CSVComparer.exe [Path to Reference CSV File] [Path to Target CSV File] [Path to Configuration XML] [Optional Path to output results file]`
 
 The configuration XML defines the behaviour of the CSV comparison, for example, what the separator character is, which columns define the unique key for a row, how to handle numeric differences and so on:
 
