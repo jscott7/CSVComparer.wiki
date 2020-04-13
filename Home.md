@@ -5,6 +5,10 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 [How to run a CSV Comparison](https://github.com/jscott7/CSVComparer/wiki/How-to-run-CSVComparer)
 
 # What's new
+
+## 2020-04-14
+Add support to optionally save output to file
+
 ## 2020-04-04
 Add *IgnoreInvalidRows* flag to configuration. If this is set to true then all rows that do not contain the same number of columns as the header row will be excluded from the comparison.
 Typically this will happen if a footer row is present
