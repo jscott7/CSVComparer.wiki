@@ -7,6 +7,9 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 # What's new
 
 ## 2020-04-14
+A single instance of the CSVComparer class can now be reused for multiple comparisons 
+
+## 2020-04-13
 Add support to optionally save output to file
 
 ## 2020-04-04
