@@ -6,6 +6,17 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2020-06-15
+Add support for single-character delimiters to be enclosed within quotes. For example:
+
+A,B,"This is a comma, in a quote", D
+
+will resolve to:
+* A
+* B
+* "This is a comma, in a quote"
+* D
+
 ## 2020-04-14
 A single instance of the CSVComparer class can now be reused for multiple comparisons 
 
