@@ -6,6 +6,9 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2020-08-12
+Fix bug where SplitStringWithQuotes does not exit when a quote is last character, for example: **A,B,"C,D"**
+
 ## 2020-06-15
 Add support for single-character delimiters to be enclosed within quotes. For example:
 
