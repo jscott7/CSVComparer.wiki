@@ -8,6 +8,7 @@ This is an example configuration file for defining the comparison behaviour
     <Column>ABC</Column>
     <Column>DEF</Column>
   </KeyColumns>
+  <IgnoreInvalidRows>true</IgnoreInvalidRows>
   <HeaderRowIndex>0</HeaderRowIndex>
   <ToleranceValue>0.1</ToleranceValue>
   <ToleranceType>Relative</ToleranceType>
@@ -27,6 +28,18 @@ A,B,C,D
 1,b,x,x
 ```
 
+## IgnoreInvalidRows
+If this is set to true then any rows that have a different number of columns will be excluded from the breaks report
+This is often the case if a footer row is included 
+```
+A,B,C,D
+1,a,x,x
+1,b,x,x
+1,b,x,x
+This is a footer
+It can be multiple rows
+```
+
 ## HeaderRowIndex
 Some CSV files (not strictly speaking CSV standard) can have additional information in the rows above the column headers.
 ```
@@ -43,7 +56,10 @@ In this case, set the HeaderRowIndex to 2. 0 the default is for the header on th
 [Optional] Default = Exact
 This defines the behaviour of comparison of numeric column values. The tolerance is applied to all numeric values in the file.
 
-ToleranceType can be set to **Absolute **or **Relative**
+ToleranceType can be set to the following values:
+
+### ToleranceType = Exact
+Break if there is any difference between values
 
 ### ToleranceType = Absolute
 Break if
