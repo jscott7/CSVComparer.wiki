@@ -6,6 +6,9 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2020-08-13 
+Change to API. ComparisonDefinition must now be applied in constructor
+
 ## 2020-08-12
 Fix bug where SplitStringWithQuotes does not exit when a quote is last character, for example: **A,B,"C,D"**
 
