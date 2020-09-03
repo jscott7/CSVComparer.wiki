@@ -6,6 +6,9 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2020-09-03
+Added support for simple directory comparisons
+
 ## 2020-08-13 
 Change to API. ComparisonDefinition must now be applied in constructor
 
