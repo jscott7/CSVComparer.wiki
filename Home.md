@@ -6,6 +6,10 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2020-09-07
+* Use Regex to match file to configuration in directory comparisons
+* If a folder is passed as the outputfile parameter then in directory comparison a results file for each configuration key will be saved
+
 ## 2020-09-03
 Added support for simple directory comparisons
 
