@@ -7,6 +7,7 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 # What's new
 
 ## 2020-09-15
+* Improve exception reporting when non-unique key columns are defined
 * Cosmetic improvements to logging/output file. 
 * Add line counts for CSV files to output
 
