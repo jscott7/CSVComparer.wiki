@@ -12,7 +12,7 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 * Add line counts for CSV files to output
 
 ## 2020-09-10
-* in directory comparison. If a candidate file doesn't match exactly, use file pattern to search
+* In directory comparison if a candidate file doesn't match exactly, use file pattern to search
 
 ## 2020-09-07
 * Use Regex to match file to configuration in directory comparisons
