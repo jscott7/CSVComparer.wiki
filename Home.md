@@ -6,6 +6,10 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2020-09-15
+* Cosmetic improvements to logging/output file. 
+* Add line counts for CSV files to output
+
 ## 2020-09-10
 * in directory comparison. If a candidate file doesn't match exactly, use file pattern to search
 
