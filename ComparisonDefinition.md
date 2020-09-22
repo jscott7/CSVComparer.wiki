@@ -8,6 +8,10 @@ This is an example configuration file for defining the comparison behaviour
     <Column>ABC</Column>
     <Column>DEF</Column>
   </KeyColumns>
+  <ExcludedColumns>
+    <Column>COL D</Column>
+    <Column>COL E</Column>
+  </ExcludedColumns>
   <IgnoreInvalidRows>true</IgnoreInvalidRows>
   <HeaderRowIndex>0</HeaderRowIndex>
   <ToleranceValue>0.1</ToleranceValue>
@@ -27,6 +31,9 @@ A,B,C,D
 1,b,x,x
 1,b,x,x
 ```
+
+## ExcludedColumns
+Sometimes a column will contain data that will always change from one file to another. A timestamp maybe or unique identifier. ExcludedColumns optionally allows such columns to be ignored from the comparison.
 
 ## IgnoreInvalidRows
 If this is set to true then any rows that have a different number of columns will be excluded from the breaks report
