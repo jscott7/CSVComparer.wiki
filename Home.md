@@ -7,6 +7,7 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 # What's new
 
 ## 2020-09-22
+* Optionally exclude columns from the comparison. A list of columns to exclude can be defined in the configuration
 * Output files for comparisons with differences are saved with Filename.BREAKS.csv
 * The output path is now specified as a directory. If it doesn't exist it will be created
 
