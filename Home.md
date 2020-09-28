@@ -6,6 +6,9 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2020-09-28 
+* Add support for empty csv files. If one or both are empty the comparison will complete with meaningful results
+
 ## 2020-09-22
 * Optionally exclude columns from the comparison. A list of columns to exclude can be defined in the configuration
 * Output files for comparisons with differences are saved with Filename.BREAKS.csv
