@@ -8,6 +8,11 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 ## 2020-09-28 
 * Add support for empty csv files. If one or both are empty the comparison will complete with meaningful results
+* Add Column Name to break details, for example:
+
+Break Type|Key|Column Name|Reference Row|Reference Value|Candidate Row|Candidate Value
+----|----|----|----|----|----|----
+ValueMismatch|7|COL B|8|32.1|8|42.1
 
 ## 2020-09-22
 * Optionally exclude columns from the comparison. A list of columns to exclude can be defined in the configuration
