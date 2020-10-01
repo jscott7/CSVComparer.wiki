@@ -6,6 +6,9 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2020-10-01
+* Populate Date in Comparison Results
+
 ## 2020-09-28 
 * Add support for empty csv files. If one or both are empty the comparison will complete with meaningful results
 * Add Column Name to break details, for example:
