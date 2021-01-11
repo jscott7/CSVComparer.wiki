@@ -6,6 +6,9 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2021-01-11
+* In orphan report, missing row index is now -1
+
 ## 2020-10-01
 * Populate Date in Comparison Results
 
