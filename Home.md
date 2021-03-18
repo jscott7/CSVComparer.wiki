@@ -6,6 +6,16 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2021-03-18
+* Add support for quotes within column fields. This now follows CSV RFC-4180 
+```
+ If double-quotes are used to enclose fields, then a double-quote
+       appearing inside a field must be escaped by preceding it with
+       another double quote.  For example:
+
+       "aaa","b""bb","ccc"
+```
+
 ## 2021-01-11
 * In orphan report, missing row index is now -1
 
