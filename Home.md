@@ -6,6 +6,13 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2021-03-25
+* Perform tolerance based comparison on mumeric values when they are enclosed by quotes
+
+COL A|COL B|COL C
+----|----|----
+"ROW 1"|"SOME VALUE"|"42.1"
+
 ## 2021-03-18
 * Add support for quotes within column fields. This now follows CSV RFC-4180 
 ```
