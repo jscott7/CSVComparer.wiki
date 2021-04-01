@@ -6,8 +6,12 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2021-04-01
+* Setup Azure Pipeline for CI
+* Process output correctly reports filenames when they end with .BREAKS.csv
+
 ## 2021-03-25
-* Perform tolerance based comparison on mumeric values when they are enclosed by quotes
+* Perform tolerance based comparison on numeric values when they are enclosed by quotes
 
 COL A|COL B|COL C
 ----|----|----
