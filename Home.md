@@ -6,6 +6,9 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2021-04-06
+* Added [coverlet](https://github.com/coverlet-coverage/coverlet) to CI
+
 ## 2021-04-01
 * Setup Azure Pipeline for CI
 * Process output correctly reports filenames when they end with .BREAKS.csv
