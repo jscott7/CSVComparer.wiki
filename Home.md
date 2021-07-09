@@ -6,6 +6,9 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2021-07-05
+* Delimit summary data by comma instead of colon. This will split summary into different cells if opened in a spreadsheet
+
 ## 2021-04-26
 * Add ability to exclude Orphans based on a Regex pattern matching the key
 
