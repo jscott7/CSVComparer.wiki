@@ -6,6 +6,22 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2021-07-09
+* Improve logging. Example output now
+```
+Searching for comparison definition for C:\temp\ReferenceDirectory\File.3456.csv
+Found Comparison Definition. ID = Test3
+Exact file match for reference: 'File.3456.csv' not found. Search using pattern: '^File.[a-zA-Z0-9]*.csv'
+Comparing C:\temp\ReferenceDirectory\File.3456.csv with C:\temp\CandidateDirectory\File.1234.csv
+Reference: C:\temp\ReferenceDirectory\File.3456.csv
+Candidate: C:\temp\CandidateDirectory\File.1234.csv
+No differences found.
+Saving results to C:\temp\testresults\Reconciliation-Results-Test3.csv
+Comparison took 25ms
+
+Finished
+```
+
 ## 2021-07-05
 * Delimit summary data by comma instead of colon. This will split summary into different cells if opened in a spreadsheet
 
