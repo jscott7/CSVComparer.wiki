@@ -22,6 +22,10 @@ Comparison took 25ms
 Finished
 ```
 
+## 2021-09-01
+* Add support for excluding value breaks based on a regex pattern match of key
+* Fix typo in <ExclusionPattern> xml
+
 ## 2021-07-05
 * Delimit summary data by comma instead of colon. This will split summary into different cells if opened in a spreadsheet
 
