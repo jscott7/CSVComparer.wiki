@@ -5,6 +5,9 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 [How to run a CSV Comparison](https://github.com/jscott7/CSVComparer/wiki/How-to-run-CSVComparer)
 
 # What's new
+## 2022-01-25
+* Updated to .NET 6.0
+
 ## 2021-09-01
 * Add support for excluding value breaks based on a regex pattern match of key
 * Fix typo in <ExclusionPattern> xml
