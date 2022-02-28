@@ -5,6 +5,10 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 [How to run a CSV Comparison](https://github.com/jscott7/CSVComparer/wiki/How-to-run-CSVComparer)
 
 # What's new
+
+## 2022-02-28
+* Refactor Console Application into new project. Use .NET 6.0 Console template
+
 ## 2022-02-01
 * Create output folder if it doesn't exist
 * Expand unit test coverage
