@@ -6,6 +6,10 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2022-10-10
+* Add CodeQL vulnerability scan to GitHub workflow
+* Refactor Orphan handling
+
 ## 2022-02-28
 * Refactor Console Application into new project. Use .NET 6.0 Console template
 
