@@ -6,6 +6,14 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2022-12-13 
+* The column(s) used for the key are included in the results table, for example **Key - ABC:DEF** below:
+```
+Break Type,Key - ABC:DEF,Column Name,Reference Row, Reference Value, Candidate Row, Candidate Value
+ValueMismatch,B:1,AnotherColumn,3,y,3,z
+ValueMismatch,B:2,AValueColumn,4,1.2,4,1.0
+RowInCandidateNotInReference,C:1,,-1,,5,
+```
 ## 2022-10-10
 * Add CodeQL vulnerability scan to GitHub workflow
 * Refactor Orphan handling
