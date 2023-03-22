@@ -6,6 +6,17 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2023-03-22
+* Change default branch from master to main
+
+Make the following changes to update local branch
+```
+git branch -m master main
+git fetch origin
+git branch -u origin/main main
+git remote set-head origin -a
+```
+
 ## 2022-12-13 
 * The column(s) used for the key are included in the results table, for example **Key - ABC:DEF** below:
 ```
