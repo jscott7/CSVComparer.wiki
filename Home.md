@@ -6,6 +6,12 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2023-03-28
+* Fix bug with splitting string containing quotes and complex delimiter, for example, using "##" delimiter:
+```
+"A##\"B contains a quote##comma\"##\"Also contains a##comma\"##D"
+```
+
 ## 2023-03-22
 * Change default branch from master to main
 
