@@ -6,6 +6,26 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2023-04-11
+* Refactor SplitRowWithQuotes to use ReadOnlySpan<char>
+
+Benchmark. Before
+
+|                       Method |            Mean |         Error |        StdDev | Ratio | RatioSD |    Gen0 |   Gen1 | Allocated | Alloc Ratio |
+|----------------------------- |----------------:|--------------:|--------------:|------:|--------:|--------:|-------:|----------:|------------:|
+|                  StringSplit |        60.68 ns |      0.351 ns |      0.328 ns | 0.000 |    0.00 |  0.0178 |      - |     224 B |       0.000 |
+| StringSplitWithQuotesControl |       339.66 ns |      0.935 ns |      0.875 ns | 0.000 |    0.00 |  0.0267 |      - |     336 B |       0.000 |
+|        StringSplitWithQuotes |       352.94 ns |      6.950 ns |      6.501 ns | 0.000 |    0.00 |  0.0267 |      - |     336 B |       0.000 |
+
+After
+
+|                       Method |            Mean |         Error |        StdDev | Ratio |    Gen0 |   Gen1 | Allocated | Alloc Ratio |
+|----------------------------- |----------------:|--------------:|--------------:|------:|--------:|-------:|----------:|------------:|
+|                  StringSplit |        60.82 ns |      0.655 ns |      0.613 ns | 0.000 |  0.0178 |      - |     224 B |       0.000 |
+| StringSplitWithQuotesControl |       141.54 ns |      1.322 ns |      1.172 ns | 0.000 |  0.0267 |      - |     336 B |       0.000 |
+|        StringSplitWithQuotes |       138.74 ns |      1.322 ns |      1.236 ns | 0.000 |  0.0267 |      - |     336 B |       0.000 |
+
+
 ## 2023-03-28
 * Fix bug with splitting string containing quotes and complex delimiter, for example, using "##" delimiter:
 ```
