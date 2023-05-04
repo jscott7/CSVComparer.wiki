@@ -6,6 +6,9 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2023-05-04
+* Change naming convention from Reference/Candidate to LeftHandSide/RightHandSide
+
 ## 2023-04-11
 * Refactor SplitRowWithQuotes to use ReadOnlySpan<char>
 
