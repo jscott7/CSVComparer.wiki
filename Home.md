@@ -6,8 +6,11 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2023-05-22 
+Replace Queue with lock statements with ConcurrentQueue. This reduced the benchmarks for different file comparison from 1.5ms to 1.28ms.
+
 ## 2023-05-15
-Created a NuGet package on NuGet.org https://www.nuget.org/packages/CSVComparer 
+Created a NuGet package on NuGet.org https://www.nuget.org/packages/CSVComparer (version 1.0.0)
 
 ## 2023-05-04
 * Change naming convention from Reference/Candidate to LeftHandSide/RightHandSide
