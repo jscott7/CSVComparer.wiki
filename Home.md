@@ -6,6 +6,9 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2023-06-17
+Fix bug where row numbers were out by 1 in the report: https://github.com/jscott7/CSVComparer/issues/40
+
 ## 2023-05-22 
 Replace Queue with lock statements with ConcurrentQueue. This reduced the benchmarks for different file comparison from 1.5ms to 1.28ms.
 
