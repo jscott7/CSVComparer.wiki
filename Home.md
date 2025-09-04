@@ -6,6 +6,9 @@ The CSVComparer is simple tool that checks two csv style files and reports the d
 
 # What's new
 
+## 2025-09-04
+Update to .NET 8.0. This makes use of performance improvements in the newer Framework
+
 ## 2023-06-17
 Fix bug where row numbers were out by 1 in the report: https://github.com/jscott7/CSVComparer/issues/40
 
